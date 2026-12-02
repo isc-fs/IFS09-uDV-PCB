@@ -131,7 +131,7 @@
 		(uuid "556161a1-7d08-4db4-834c-5961f6f73848")
 	)
 	(fp_line
-		(start -16.4 17.8)
+		(start -16.4 16)
 		(end -16.4 13.8)
 		(stroke
 			(width 0.2)
@@ -252,7 +252,7 @@
 	)
 	(fp_line
 		(start 44.4 13.8)
-		(end 44.4 17.8)
+		(end 44.4 16)
 		(stroke
 			(width 0.2)
 			(type solid)
