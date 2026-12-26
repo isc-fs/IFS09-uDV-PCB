@@ -12244,7 +12244,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "1uF 50V 10% X7R 0805 MLCC"
 			(at 311.15 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12257,6 +12257,28 @@
 		)
 		(pin "2"
 			(uuid "5b098a55-069c-4e47-be70-dd6bfa2d1566")
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 311.15 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR71H105KA12L"
+			(at 311.15 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "7b11b3b5-f4e8-4719-8067-220d9078d36b")
@@ -14777,7 +14799,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "1uF 50V 10% X7R 0805 MLCC"
 			(at 259.08 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -14790,6 +14812,28 @@
 		)
 		(pin "2"
 			(uuid "d2ddd090-b607-44bd-8c79-22b299af6dfd")
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 259.08 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR71H105KA12L"
+			(at 259.08 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "5796b1c6-6de7-4fe1-be4e-e5a5f1b30885")
@@ -16175,7 +16219,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "1uF 50V 10% X7R 0805 MLCC"
 			(at 259.08 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -16188,6 +16232,28 @@
 		)
 		(pin "2"
 			(uuid "4f6b6cbc-93d4-482f-b0c2-729c5c84786c")
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 259.08 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR71H105KA12L"
+			(at 259.08 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "42dd73d7-a031-49dc-a0d4-5520eb3d0583")
@@ -16314,7 +16380,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 178.7652 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -16336,7 +16402,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 50V 10% X7R 1210 MLCC"
 			(at 177.8 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -16349,6 +16415,28 @@
 		)
 		(pin "2"
 			(uuid "05c1edad-9f92-4b03-b50c-08e527027141")
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 177.8 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM32ER71H106KA12L"
+			(at 177.8 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "eba103b9-c07b-4d63-8e2c-553a0856660c")
@@ -17667,7 +17755,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 25V 10% X7R 0805 MLCC"
 			(at 204.47 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -17680,6 +17768,28 @@
 		)
 		(pin "2"
 			(uuid "8484b2bb-43f7-4679-ba95-49f8e6d2a301")
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 204.47 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR71E106KA73L"
+			(at 204.47 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "c5d543b0-ae8b-4286-9803-79dc55c9b118")
@@ -18253,7 +18363,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "470nF 50V 10% X7R 0805 MLCC"
 			(at 191.77 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -18266,6 +18376,28 @@
 		)
 		(pin "2"
 			(uuid "89980dbc-352b-4151-bf77-e4e3592d75ea")
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 191.77 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR71H474KA88L"
+			(at 191.77 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d99e64e6-0980-4555-af80-043e7633be73")
@@ -18773,7 +18905,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 25V 10% X7R 0805 MLCC"
 			(at 204.47 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -18786,6 +18918,28 @@
 		)
 		(pin "2"
 			(uuid "1ec28bbc-e59f-4f1f-8c94-607d5e26da8a")
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 204.47 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR71E106KA73L"
+			(at 204.47 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "c2c906d6-aaab-4df4-b863-783819d93b0d")
@@ -21191,7 +21345,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "470nF 50V 10% X7R 0805 MLCC"
 			(at 191.77 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -21204,6 +21358,28 @@
 		)
 		(pin "2"
 			(uuid "98378b1f-e43e-4fa3-8bd8-1538959fffe9")
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 191.77 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR71H474KA88L"
+			(at 191.77 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "c120b623-43d3-4a91-b129-9be9f3af1c97")
@@ -21336,7 +21512,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 178.7652 270.51 0)
 			(hide yes)
 			(show_name no)
@@ -21358,7 +21534,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 50V 10% X7R 1210 MLCC"
 			(at 177.8 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -21371,6 +21547,28 @@
 		)
 		(pin "2"
 			(uuid "e39dd203-e1d9-4b0e-9998-a06f6011f3be")
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 177.8 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM32ER71H106KA12L"
+			(at 177.8 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9b5be5e6-d5da-42ee-826c-1e36b9b8ec00")
