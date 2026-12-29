@@ -10135,7 +10135,7 @@
 		)
 		(uuid "3c044464-47d0-4c94-993b-6dbd44c5b2df")
 	)
-	(label "CAN 1 H DATALOGGER"
+	(label "CAN1_DATALOGGER_P"
 		(at 374.65 35.56 0)
 		(effects
 			(font
@@ -10255,7 +10255,7 @@
 		)
 		(uuid "5acd543b-14e5-496f-8a01-c05063849b75")
 	)
-	(label "CAN H 2"
+	(label "CAN2_P"
 		(at 374.65 27.94 0)
 		(effects
 			(font
@@ -10345,7 +10345,7 @@
 		)
 		(uuid "76431416-6851-4161-a444-d5cd0d47d448")
 	)
-	(label "CAN L 2"
+	(label "CAN2_N"
 		(at 351.79 55.88 180)
 		(effects
 			(font
@@ -10365,7 +10365,7 @@
 		)
 		(uuid "7dcdf67b-031d-4fe1-87f1-7b9801334df4")
 	)
-	(label "CAN H 2"
+	(label "CAN2_P"
 		(at 100.33 208.28 0)
 		(effects
 			(font
@@ -10385,7 +10385,7 @@
 		)
 		(uuid "82484a4a-8917-47f0-89e4-822ec1004f0d")
 	)
-	(label "CAN 1 H DATALOGGER"
+	(label "CAN1_DATALOGGER_P"
 		(at 356.87 78.74 180)
 		(effects
 			(font
@@ -10485,7 +10485,7 @@
 		)
 		(uuid "a2791c3c-55d0-4a92-837a-799975f3dd36")
 	)
-	(label "CAN 1 L DATALOGGER"
+	(label "CAN1_DATALOGGER_N"
 		(at 374.65 38.1 0)
 		(effects
 			(font
@@ -10525,7 +10525,7 @@
 		)
 		(uuid "a5db414f-2a35-46ea-8717-70706de1ee68")
 	)
-	(label "CAN 1 L DATALOGGER"
+	(label "CAN1_DATALOGGER_N"
 		(at 100.33 203.2 0)
 		(effects
 			(font
@@ -10585,7 +10585,7 @@
 		)
 		(uuid "b1bbdbb2-395e-48a1-b935-1e145d548633")
 	)
-	(label "CAN 1 H DATALOGGER"
+	(label "CAN1_DATALOGGER_P"
 		(at 100.33 205.74 0)
 		(effects
 			(font
@@ -10595,7 +10595,7 @@
 		)
 		(uuid "b63a9641-69cd-46a9-b0ba-104ea7ef5935")
 	)
-	(label "CAN 1 L DATALOGGER"
+	(label "CAN1_DATALOGGER_N"
 		(at 374.65 40.64 0)
 		(effects
 			(font
@@ -10625,7 +10625,7 @@
 		)
 		(uuid "bb337305-9613-420d-a0d1-931752fff8b9")
 	)
-	(label "CAN L 2"
+	(label "CAN2_N"
 		(at 100.33 210.82 0)
 		(effects
 			(font
@@ -10695,7 +10695,7 @@
 		)
 		(uuid "db3b837f-624e-4d76-aa65-6a5309511710")
 	)
-	(label "CAN 1 H DATALOGGER"
+	(label "CAN1_DATALOGGER_P"
 		(at 374.65 43.18 0)
 		(effects
 			(font
@@ -10795,7 +10795,7 @@
 		)
 		(uuid "f02bb785-3450-4140-be8f-701cdc8d82df")
 	)
-	(label "CAN 1 L DATALOGGER"
+	(label "CAN1_DATALOGGER_N"
 		(at 356.87 76.2 180)
 		(effects
 			(font
