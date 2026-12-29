@@ -1,0 +1,16 @@
+Conectividad original conservada excepto retirada de SW1 y adición de C10 y JP1.
+C10 ['/Sensor SDC micro (A4)', 'GND']
+R24 ['/Sensor SDC micro (A4)', 'GND']
+C1 U2 1 4.475 mm entre centros de pads, vías GND cercanas 2
+C2 U3 1 4.812 mm entre centros de pads, vías GND cercanas 2
+C3 U2 3 4.689 mm entre centros de pads, vías GND cercanas 2
+C4 U3 3 4.963 mm entre centros de pads, vías GND cercanas 2
+C5 MAIN1 14 3.95 mm entre centros de pads, vías GND cercanas 1
+C6 MAIN1 16 3.95 mm entre centros de pads, vías GND cercanas 1
+C7 MAIN1 12 3.95 mm entre centros de pads, vías GND cercanas 1
+C8 MAIN1 13 3.95 mm entre centros de pads, vías GND cercanas 1
+C9 MAIN1 18 3.95 mm entre centros de pads, vías GND cercanas 1
+C10 MAIN1 15 3.95 mm entre centros de pads, vías GND cercanas 1
+Vías 490 mínimo entre borde de vía y cobre SMD 0.31095 mm en pad 0
+Anchuras mínimas y pares de vías comprobados.
+JP1 abierto entre K2.21 y K2.24. Dos taladros de 1,3 mm a 5,08 mm.

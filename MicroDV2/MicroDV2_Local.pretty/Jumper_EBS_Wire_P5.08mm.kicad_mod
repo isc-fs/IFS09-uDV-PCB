@@ -1,0 +1,14 @@
+(footprint
+"Jumper_EBS_Wire_P5.08mm"
+(version 20260206)
+(generator "pcbnew")
+(layer "F.Cu")
+(descr "Cable temporal de banco. Retirar antes de montar en el coche.")
+(property "Reference" "REF**" (at 2.54 0 0) (layer "F.Fab") (hide yes) (uuid "dad7b022-e52e-410c-9fb1-0c73542f8c8a") (effects (font (size 1 1) (thickness 0.15))))
+(property "Value" "Jumper_EBS_Wire_P5.08mm" (at 2.54 0 0) (layer "F.Fab") (uuid "7d92b906-4ca8-47a6-8234-cda942a6dcd4") (effects (font (size 1 1) (thickness 0.15))))
+(property "Description" "Cable temporal de banco. Retirar antes de montar en el coche." (at 2.54 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "f3da97bc-dcbf-4b33-a619-ea9933e95556") (effects (font (size 1.27 1.27) (thickness 0.15))))
+(property "Datasheet" "" (at 2.54 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "2e929898-784e-442d-b8c8-7936840337e7") (effects (font (size 1.27 1.27) (thickness 0.15))))
+(attr through_hole exclude_from_pos_files exclude_from_bom)
+(fp_rect (start -1.45 -1.45) (end 6.53 1.45) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "8215f7ab-11f6-44dd-a0d5-b42614ae1720"))
+(pad "1" thru_hole circle (at 0.0 0) (size 2.3 2.3) (drill 1.3) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (uuid "a883a93b-8acb-48a0-841f-76f20e6c7463"))
+(pad "2" thru_hole circle (at 5.08 0) (size 2.3 2.3) (drill 1.3) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (uuid "b571b8de-eba9-49e6-a43e-9a9407ce6a95")))

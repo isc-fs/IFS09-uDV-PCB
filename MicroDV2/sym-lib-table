@@ -1,0 +1,6 @@
+(sym_lib_table
+(version 7)
+(lib (name "ISC_conectores") (type "KiCad") (uri "${KIPRJMOD}/ISC_conectores.kicad_sym") (options "") (descr "MicroDV2"))
+(lib (name "ISC_modulos_pcb") (type "KiCad") (uri "${KIPRJMOD}/ISC_modulos_pcb.kicad_sym") (options "") (descr "MicroDV2"))
+(lib (name "Local") (type "KiCad") (uri "${KIPRJMOD}/Local.kicad_sym") (options "") (descr "MicroDV2"))
+(lib (name "PCM_4ms_Connector") (type "KiCad") (uri "${KIPRJMOD}/PCM_4ms_Connector.kicad_sym") (options "") (descr "MicroDV2")))

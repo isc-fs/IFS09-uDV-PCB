@@ -1,0 +1,33 @@
+﻿Cantidad,Fabricante,MPN,Posiciones,Valor,Huella,Detalle,Fuente
+2,Murata Electronics,GRM32ER71H106KA12L,C1 C2,10u,Capacitor_SMD:C_1210_3225Metric,,https://www.digikey.com/en/products/detail/murata-electronics/GRM32ER71H106KA12L/2548481
+2,Murata Electronics,GRM21BC71E106KE11L,C3 C4,10u,Capacitor_SMD:C_0805_2012Metric,25 V X7S ±10%,https://www.digikey.com/en/products/detail/murata-electronics/GRM21BC71E106KE11L/5027581
+4,Murata Electronics,GRM21BR71H105KA12L,C5 C6 C9 C10,1u,Capacitor_SMD:C_0805_2012Metric,,https://www.digikey.com/en/products/detail/murata-electronics/GRM21BR71H105KA12L/1244326
+2,Murata Electronics,GRM21BR71H474KA88L,C7 C8,470n,Capacitor_SMD:C_0805_2012Metric,,https://www.digikey.com/en/products/detail/murata-electronics/GRM21BR71H474KA88L/702592
+5,Nexperia,"PMEG6010CEH,115",D1 D2 D19 D20 D21,PMEG6010CEH,Diode_SMD:D_SOD-123F,,https://www.nexperia.com/product/PMEG6010CEH
+2,Kingbright,KPT-2012LVZGCK,D3 D4,KPT-2012LVZGCK,LED_SMD:LED_0805_2012Metric,,https://www.ttieurope.com/content/dam/tti-europe/manufacturers/kingbright/resources/Kingbright_2012LVZGCK_datasheet.pdf#page=1
+9,Würth Elektronik,150080RS75000,D7 D8 D9 D11 D12 D13 D14 D26 D27,150080RS75000,MicroDV2_Local:LED_150080RS75000_WRE,,https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/150080RS75000/4489916
+2,Diodes Incorporated,BZT52C15-7-F,DZ3 DZ6,BZT52C15,Diode_SMD:D_SOD-123,,https://www.diodes.com/datasheet/download/BZT52Cxx.pdf#page=1
+2,Nexperia,"BZX84-C12,215",DZ4 DZ5,BZX84-C12,Package_TO_SOT_SMD:SOT-23,,https://assets.nexperia.com/documents/data-sheet/BZX84_SER.pdf#page=1
+1,TE Connectivity,1-776087-1,J1,1-776087-1,MicroDV2_Local:AMPSEAL_23_edge_silk,,https://www.te.com/en/product-1-776087-1.html
+1,Molex,430450600,J2,430450600,MicroDV2_Local:CON_430450600_MOL,,https://www.molex.com/en-us/products/part-detail/430450600
+1,Molex,430450200,J3,430450200,Connector_MicroDV2:MicroFit_02x01_P3.00mm_horizontal,Micro-Fit de 2 vías · comprobar mazo,https://www.molex.com/en-us/products/part-detail/430450200
+1,TE Connectivity,776267-1,J5,776267-1,MicroDV2_Local:AMPSEAL_14_edge_silk,,https://www.te.com/en/product-776267-1.html
+1,TE Connectivity,8-1393243-2,K1,RT425012,Relay_THT:Relay_DPDT_Schrack-RT2-FormC_RM5mm,RT425012 · bobina 12 V,https://www.te.com/en/product-8-1393243-2.html
+2,TE Connectivity,8-1393243-5,K2 K3,RT425024,Relay_THT:Relay_DPDT_Schrack-RT2-FormC_RM5mm,RT425024 · bobina 24 V,https://www.te.com/en/product-8-1393243-5.html
+2,Nexperia,PMV37ENEAR,Q2 Q11,PMV37ENEA,Package_TO_SOT_SMD:SOT-23,,https://www.nexperia.com/chemical-content/PMV37ENEA.html
+4,Nexperia,"BC846B,215",Q3 Q9 Q12 Q14,BC846B,Package_TO_SOT_SMD:SOT-23,,https://www.nexperia.com/products/bipolar-transistors/general-purpose-and-low-vcesat-bipolar-transistors/single-bipolar-transistors/single-bipolar-transistors-100-v/series/BC846X-SERIES.html
+2,Nexperia,"BC856B,215",Q4 Q10,BC856B,Package_TO_SOT_SMD:SOT-23,,https://www.nexperia.com/products/bipolar-transistors/general-purpose-bipolar-transistors/transistors-single-pnp/series/BC856-BC857-BC858.html
+1,Alpha & Omega Semiconductor,AO3434A,Q5,AO3434A,Package_TO_SOT_SMD:SOT-23,,https://www.aosmd.com/products/mosfets/low-voltage-mosfets-12v-30v/ao3434a
+2,Alpha & Omega Semiconductor,AOD4185,Q13 Q15,AOD4185,Package_TO_SOT_SMD:TO-252-2,,https://www.aosmd.com/products/mosfets/p-channel-mosfets-8v-60v/aod4185
+17,Panasonic,ERJ6ENF1002V,R3 R5 R6 R7 R10 R15 R17 R18 R19 R22 R23 R25 R27 R40 R42 R43 R45,10k,MicroDV2_Local:R_0805_PAN,,https://na.industrial.panasonic.com/products/resistors/smd-chip-resistors/series/57494/model/67527
+10,Panasonic,ERJ6ENF4701V,R4 R8 R9 R20 R26 R30 R47 R50 R51 R54,4.7k,MicroDV2_Local:R_0805_PAN,,https://industrial.panasonic.com/tw/products/pt/general-purpose-chip-resistors/models/ERJ6ENF4701V
+2,Panasonic,ERJ6ENF2201V,R11 R14,2.2k,MicroDV2_Local:R_0805_PAN,,https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF2201V
+2,Panasonic,ERJ6ENF2202V,R12 R13,22k,MicroDV2_Local:R_0805_PAN,,https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF2202V
+6,Panasonic,ERJ6ENF1001V,R16 R24 R28 R29 R31 R41,1k,MicroDV2_Local:R_0805_PAN,,https://na.industrial.panasonic.com/products/resistors/smd-chip-resistors/lineup/chip-resistors/series/57494/model/67525
+1,Panasonic,ERJ6ENF2200V,R21,220,MicroDV2_Local:R_0805_PAN,,https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF2200V
+1,Panasonic,ERJ6ENF1501V,R46,1.5k,MicroDV2_Local:R_0805_PAN,,https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF1501V
+2,Panasonic,ERJ6ENF1003V,R48 R52,100k,MicroDV2_Local:R_0805_PAN,,https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF1003V
+2,Panasonic,ERJ6ENF5601V,R49 R53,5.6k,MicroDV2_Local:R_0805_PAN,,https://industrial.panasonic.com/cdbs/www-cgi/auto-publishing.cgi?cd=ERJ6ENF5601V&layer=5&region=KR&type=RODU#page=1
+8,Keystone Electronics,5000,TP1 TP2 TP3 TP4 TP7 TP8 TP9 TP10,5000,TestPoint:TestPoint_Keystone_5000-5004_Miniature,,https://www.digikey.com/en/products/detail/keystone-electronics/5000/255326
+1,Murata Power Solutions,OKI-78SR-12/1.0-W36-C,U2,OKI-78SR-12/1.0-W36-C,Converter_DCDC:Converter_DCDC_Murata_OKI-78SR_Vertical,"Vertical 16,5 mm · 12 V 1 A",https://www.digikey.com/en/products/detail/murata-power-solutions-inc/OKI-78SR-12-1-0-W36-C/6817698
+1,Murata Power Solutions,OKI-78SR-5/1.5-W36-C,U3,OKI-78SR-5/1.5-W36-C,Converter_DCDC:Converter_DCDC_Murata_OKI-78SR_Vertical,"Vertical · 5 V 1,5 A",https://www.digikey.com/en/products/detail/murata-power-solutions-inc/OKI-78SR-5-1-5-W36-C/2259781
